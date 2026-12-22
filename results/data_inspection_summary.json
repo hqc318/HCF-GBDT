@@ -1,0 +1,105 @@
+{
+  "svc_2022": {
+    "csv_mb": 3066.78,
+    "parquet_mb": 281.8,
+    "convert_sec": 4.94,
+    "rows": 9755427,
+    "unique_npis": 1148873,
+    "unique_hcpcs": 6326
+  },
+  "prov_2022": {
+    "csv_mb": 484.67,
+    "parquet_mb": 96.36,
+    "convert_sec": 2.93,
+    "rows": 1230293,
+    "selected_cols": 61,
+    "cc_cols": [
+      "Bene_CC_BH_ADHD_OthCD_V1_Pct",
+      "Bene_CC_BH_Alcohol_Drug_V1_Pct",
+      "Bene_CC_BH_Tobacco_V1_Pct",
+      "Bene_CC_BH_Alz_NonAlzdem_V2_Pct",
+      "Bene_CC_BH_Anxiety_V1_Pct",
+      "Bene_CC_BH_Bipolar_V1_Pct",
+      "Bene_CC_BH_Mood_V2_Pct",
+      "Bene_CC_BH_Depress_V1_Pct",
+      "Bene_CC_BH_PD_V1_Pct",
+      "Bene_CC_BH_PTSD_V1_Pct",
+      "Bene_CC_BH_Schizo_OthPsy_V1_Pct",
+      "Bene_CC_PH_Asthma_V2_Pct",
+      "Bene_CC_PH_Afib_V2_Pct",
+      "Bene_CC_PH_Cancer6_V2_Pct",
+      "Bene_CC_PH_CKD_V2_Pct",
+      "Bene_CC_PH_COPD_V2_Pct",
+      "Bene_CC_PH_Diabetes_V2_Pct",
+      "Bene_CC_PH_HF_NonIHD_V2_Pct",
+      "Bene_CC_PH_Hyperlipidemia_V2_Pct",
+      "Bene_CC_PH_Hypertension_V2_Pct",
+      "Bene_CC_PH_IschemicHeart_V2_Pct",
+      "Bene_CC_PH_Osteoporosis_V2_Pct",
+      "Bene_CC_PH_Parkinson_V2_Pct",
+      "Bene_CC_PH_Arthritis_V2_Pct",
+      "Bene_CC_PH_Stroke_TIA_V2_Pct"
+    ]
+  },
+  "svc_2023": {
+    "csv_mb": 3062.33,
+    "parquet_mb": 269.95,
+    "convert_sec": 4.47,
+    "rows": 9660647,
+    "unique_npis": 1175281,
+    "unique_hcpcs": 6405
+  },
+  "prov_2023": {
+    "csv_mb": 495.3,
+    "parquet_mb": 98.33,
+    "convert_sec": 3.56,
+    "rows": 1259343,
+    "selected_cols": 61,
+    "cc_cols": [
+      "Bene_CC_BH_ADHD_OthCD_V1_Pct",
+      "Bene_CC_BH_Alcohol_Drug_V1_Pct",
+      "Bene_CC_BH_Tobacco_V1_Pct",
+      "Bene_CC_BH_Alz_NonAlzdem_V2_Pct",
+      "Bene_CC_BH_Anxiety_V1_Pct",
+      "Bene_CC_BH_Bipolar_V1_Pct",
+      "Bene_CC_BH_Mood_V2_Pct",
+      "Bene_CC_BH_Depress_V1_Pct",
+      "Bene_CC_BH_PD_V1_Pct",
+      "Bene_CC_BH_PTSD_V1_Pct",
+      "Bene_CC_BH_Schizo_OthPsy_V1_Pct",
+      "Bene_CC_PH_Asthma_V2_Pct",
+      "Bene_CC_PH_Afib_V2_Pct",
+      "Bene_CC_PH_Cancer6_V2_Pct",
+      "Bene_CC_PH_CKD_V2_Pct",
+      "Bene_CC_PH_COPD_V2_Pct",
+      "Bene_CC_PH_Diabetes_V2_Pct",
+      "Bene_CC_PH_HF_NonIHD_V2_Pct",
+      "Bene_CC_PH_Hyperlipidemia_V2_Pct",
+      "Bene_CC_PH_Hypertension_V2_Pct",
+      "Bene_CC_PH_IschemicHeart_V2_Pct",
+      "Bene_CC_PH_Osteoporosis_V2_Pct",
+      "Bene_CC_PH_Parkinson_V2_Pct",
+      "Bene_CC_PH_Arthritis_V2_Pct",
+      "Bene_CC_PH_Stroke_TIA_V2_Pct"
+    ]
+  },
+  "labels_2022": {
+    "total_providers": 1230293,
+    "fraud_abuse_pos": 459,
+    "fraud_abuse_rate_pct": 0.0373,
+    "strict_fraud_pos": 179,
+    "strict_fraud_rate_pct": 0.0145
+  },
+  "labels_2023": {
+    "total_providers": 1259343,
+    "fraud_abuse_pos": 300,
+    "fraud_abuse_rate_pct": 0.0238,
+    "strict_fraud_pos": 109,
+    "strict_fraud_rate_pct": 0.0087
+  },
+  "oot_2023_post2023_excl": {
+    "total_2023": 1259343,
+    "excluded_2024_2026_pos": 292,
+    "brand_new_unseen_pos": 292
+  }
+}

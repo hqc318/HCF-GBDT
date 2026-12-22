@@ -1,0 +1,237 @@
+{
+  "total_rows": 19416074,
+  "scale_scaling": [
+    {
+      "engine": "Pandas",
+      "rows_in": 2000000,
+      "threads": 1,
+      "rows_out": 236681,
+      "elapsed_sec": 3.247,
+      "peak_rss_gb": 1.092,
+      "mean_res_pay_chk": -0.016688,
+      "throughput_k_rows_s": 615.95
+    },
+    {
+      "engine": "DuckDB",
+      "rows_in": 2000000,
+      "threads": 16,
+      "rows_out": 236681,
+      "elapsed_sec": 1.258,
+      "peak_rss_gb": 0.832,
+      "mean_res_pay_chk": -0.016752,
+      "throughput_k_rows_s": 1589.83
+    },
+    {
+      "engine": "PySpark",
+      "rows_in": 2000000,
+      "threads": 16,
+      "rows_out": 236681,
+      "elapsed_sec": 19.286,
+      "peak_rss_gb": 6.948,
+      "mean_res_pay_chk": -0.016799,
+      "throughput_k_rows_s": 103.7
+    },
+    {
+      "engine": "Pandas",
+      "rows_in": 5000000,
+      "threads": 1,
+      "rows_out": 588247,
+      "elapsed_sec": 7.008,
+      "peak_rss_gb": 2.372,
+      "mean_res_pay_chk": -0.016928,
+      "throughput_k_rows_s": 713.47
+    },
+    {
+      "engine": "DuckDB",
+      "rows_in": 5000000,
+      "threads": 16,
+      "rows_out": 588247,
+      "elapsed_sec": 2.085,
+      "peak_rss_gb": 1.342,
+      "mean_res_pay_chk": -0.016916,
+      "throughput_k_rows_s": 2398.08
+    },
+    {
+      "engine": "PySpark",
+      "rows_in": 5000000,
+      "threads": 16,
+      "rows_out": 588247,
+      "elapsed_sec": 30.75,
+      "peak_rss_gb": 9.77,
+      "mean_res_pay_chk": -0.016879,
+      "throughput_k_rows_s": 162.6
+    },
+    {
+      "engine": "Pandas",
+      "rows_in": 10000000,
+      "threads": 1,
+      "rows_out": 1177864,
+      "elapsed_sec": 15.924,
+      "peak_rss_gb": 4.46,
+      "mean_res_pay_chk": -0.016606,
+      "throughput_k_rows_s": 627.98
+    },
+    {
+      "engine": "DuckDB",
+      "rows_in": 10000000,
+      "threads": 16,
+      "rows_out": 1177864,
+      "elapsed_sec": 3.612,
+      "peak_rss_gb": 2.346,
+      "mean_res_pay_chk": -0.01662,
+      "throughput_k_rows_s": 2768.55
+    },
+    {
+      "engine": "PySpark",
+      "rows_in": 10000000,
+      "threads": 16,
+      "rows_out": 1177864,
+      "elapsed_sec": 48.484,
+      "peak_rss_gb": 13.202,
+      "mean_res_pay_chk": -0.016606,
+      "throughput_k_rows_s": 206.25
+    },
+    {
+      "engine": "Pandas",
+      "rows_in": 19416074,
+      "threads": 1,
+      "rows_out": 2324154,
+      "elapsed_sec": 50.898,
+      "peak_rss_gb": 8.636,
+      "mean_res_pay_chk": -0.017077,
+      "throughput_k_rows_s": 381.47
+    },
+    {
+      "engine": "DuckDB",
+      "rows_in": 19416074,
+      "threads": 16,
+      "rows_out": 2324154,
+      "elapsed_sec": 6.695,
+      "peak_rss_gb": 8.124,
+      "mean_res_pay_chk": -0.017097,
+      "throughput_k_rows_s": 2900.09
+    },
+    {
+      "engine": "PySpark",
+      "rows_in": 19416074,
+      "threads": 16,
+      "rows_out": 2324154,
+      "elapsed_sec": 34.817,
+      "peak_rss_gb": 20.994,
+      "mean_res_pay_chk": -0.017083,
+      "throughput_k_rows_s": 557.66
+    }
+  ],
+  "core_scaling": [
+    {
+      "engine": "DuckDB",
+      "rows_in": 19416074,
+      "threads": 1,
+      "rows_out": 2324154,
+      "elapsed_sec": 23.406,
+      "peak_rss_gb": 5.454,
+      "mean_res_pay_chk": -0.017097,
+      "speedup": 1.0,
+      "throughput_k_rows_s": 829.53
+    },
+    {
+      "engine": "DuckDB",
+      "rows_in": 19416074,
+      "threads": 4,
+      "rows_out": 2324154,
+      "elapsed_sec": 10.278,
+      "peak_rss_gb": 7.655,
+      "mean_res_pay_chk": -0.017097,
+      "speedup": 2.28,
+      "throughput_k_rows_s": 1889.09
+    },
+    {
+      "engine": "DuckDB",
+      "rows_in": 19416074,
+      "threads": 8,
+      "rows_out": 2324154,
+      "elapsed_sec": 6.291,
+      "peak_rss_gb": 7.761,
+      "mean_res_pay_chk": -0.017097,
+      "speedup": 3.72,
+      "throughput_k_rows_s": 3086.33
+    },
+    {
+      "engine": "DuckDB",
+      "rows_in": 19416074,
+      "threads": 16,
+      "rows_out": 2324154,
+      "elapsed_sec": 4.603,
+      "peak_rss_gb": 7.959,
+      "mean_res_pay_chk": -0.017097,
+      "speedup": 5.08,
+      "throughput_k_rows_s": 4218.13
+    },
+    {
+      "engine": "DuckDB",
+      "rows_in": 19416074,
+      "threads": 32,
+      "rows_out": 2324154,
+      "elapsed_sec": 3.182,
+      "peak_rss_gb": 8.493,
+      "mean_res_pay_chk": -0.017097,
+      "speedup": 7.36,
+      "throughput_k_rows_s": 6101.85
+    },
+    {
+      "engine": "PySpark",
+      "rows_in": 19416074,
+      "threads": 1,
+      "rows_out": 2324154,
+      "elapsed_sec": 173.338,
+      "peak_rss_gb": 4.637,
+      "mean_res_pay_chk": -0.017083,
+      "speedup": 1.0,
+      "throughput_k_rows_s": 112.01
+    },
+    {
+      "engine": "PySpark",
+      "rows_in": 19416074,
+      "threads": 4,
+      "rows_out": 2324154,
+      "elapsed_sec": 65.596,
+      "peak_rss_gb": 10.034,
+      "mean_res_pay_chk": -0.017083,
+      "speedup": 2.64,
+      "throughput_k_rows_s": 295.99
+    },
+    {
+      "engine": "PySpark",
+      "rows_in": 19416074,
+      "threads": 8,
+      "rows_out": 2324154,
+      "elapsed_sec": 47.265,
+      "peak_rss_gb": 19.51,
+      "mean_res_pay_chk": -0.017083,
+      "speedup": 3.67,
+      "throughput_k_rows_s": 410.79
+    },
+    {
+      "engine": "PySpark",
+      "rows_in": 19416074,
+      "threads": 16,
+      "rows_out": 2324154,
+      "elapsed_sec": 38.791,
+      "peak_rss_gb": 21.351,
+      "mean_res_pay_chk": -0.017083,
+      "speedup": 4.47,
+      "throughput_k_rows_s": 500.53
+    },
+    {
+      "engine": "PySpark",
+      "rows_in": 19416074,
+      "threads": 32,
+      "rows_out": 2324154,
+      "elapsed_sec": 28.985,
+      "peak_rss_gb": 23.029,
+      "mean_res_pay_chk": -0.017083,
+      "speedup": 5.98,
+      "throughput_k_rows_s": 669.87
+    }
+  ]
+}

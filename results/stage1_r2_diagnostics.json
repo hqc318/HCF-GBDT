@@ -1,0 +1,38 @@
+{
+  "pay": {
+    "r2_normal": 0.8856,
+    "r2_fraud": 0.7827,
+    "mean_res_normal": 0.0002,
+    "mean_res_fraud": 0.1867
+  },
+  "chrg": {
+    "r2_normal": 0.8605,
+    "r2_fraud": 0.7813,
+    "mean_res_normal": 0.0002,
+    "mean_res_fraud": 0.123
+  },
+  "alowd": {
+    "r2_normal": 0.8881,
+    "r2_fraud": 0.7851,
+    "mean_res_normal": 0.0002,
+    "mean_res_fraud": 0.2232
+  },
+  "srvcs": {
+    "r2_normal": 0.8947,
+    "r2_fraud": 0.7806,
+    "mean_res_normal": 0.0002,
+    "mean_res_fraud": 0.2166
+  },
+  "ppb": {
+    "r2_normal": 0.6935,
+    "r2_fraud": 0.4507,
+    "mean_res_normal": 0.0001,
+    "mean_res_fraud": 0.1785
+  },
+  "spb": {
+    "r2_normal": 0.7621,
+    "r2_fraud": 0.512,
+    "mean_res_normal": 0.0002,
+    "mean_res_fraud": 0.1817
+  }
+}

@@ -1,0 +1,30 @@
+# Raw datasets and large binary artifacts (reproduced via src/01_download_and_inspect.py)
+data/
+*.csv
+*.parquet
+*.npz
+*.npy
+*.pkl
+*.joblib
+*.h5
+
+# Vector PDF duplicates and scratch figures
+figures/*.pdf
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.conda/
+
+# IDE, OS, logs, and local env files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+.env
+*.tmp
